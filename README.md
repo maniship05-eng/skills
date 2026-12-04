@@ -13,7 +13,8 @@ The skill checks your screen against Nielsen's 10 usability heuristics and again
 
 I built it because I wanted honest, structured feedback on my own screens every day, not vague comments. I'm a product designer, and I use it on my own work before I share it.
 
-![Sample report](examples/sample-report.png)
+![Before and after: what the skill suggested](Example/sample-report.png)
+[See the full PDF report](Example/ux-critique-gemini-chat.pdf)
 
 ## Install
 
